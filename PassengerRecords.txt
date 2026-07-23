@@ -1,0 +1,9 @@
+Passenger Records
+==============================
+Passenger ID : 1001
+Name         : pranitha
+Age          : 20
+Gender       : F
+Seat Number  : 1
+Status       : Confirmed
+-----------------------------
